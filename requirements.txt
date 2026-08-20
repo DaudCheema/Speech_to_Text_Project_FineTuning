@@ -1,0 +1,9 @@
+torch
+transformers
+datasets<3.0.0
+evaluate
+jiwer
+soundfile
+librosa
+accelerate
+huggingface_hub

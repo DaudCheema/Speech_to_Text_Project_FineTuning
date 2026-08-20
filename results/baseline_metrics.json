@@ -1,0 +1,10 @@
+{
+  "model": "openai/whisper-base",
+  "dataset": "google/fleurs (mr_in)",
+  "baseline_wer": 148.76,
+  "samples_evaluated": 150,
+  "error_analysis": {
+    "script_mismatch": "Model defaulted to Latin phonetic transcription instead of Devanagari script.",
+    "hallucination_loop": "Observed autoregressive collapse on unfamiliar phonemes."
+  }
+}
